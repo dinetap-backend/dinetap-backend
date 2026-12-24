@@ -1,36 +1,28 @@
-# 👋 Hey, I'm Shahnawaz  
+# Hi, I'm Shahnawaz 👋
 
-🚀 Backend & Blockchain Developer | TypeScript | NestJS | Web3 | Solidity  
+**Backend & Blockchain Developer** | TypeScript · Rust · Go · Python
 
-💡 Passionate about scalable backend systems, real-time communication (Socket.IO, WebRTC), and blockchain innovation.
+I build backend services, APIs and Web3 applications. I'm interested in
+scalable systems, real-time communication and the Solana ecosystem,
+and I enjoy contributing to open source.
 
----
+## Tech Stack
+- **Languages:** TypeScript, JavaScript, Rust, Go, Python, Solidity
+- **Backend:** Node.js, Express, NestJS
+- **Databases:** PostgreSQL, MongoDB, Redis
+- **Real-time:** Socket.IO, WebRTC
+- **Tools:** Docker, Git, Linux (Fedora)
 
-## 🧱 Tech Stack
-**Languages:** TypeScript, JavaScript, Rust (learning)  
-**Backend:** Node.js, Express.js, NestJS  
-**Databases:** MongoDB, PostgreSQL, Redis  
-**Realtime:** Socket.IO, WebRTC  
-**Blockchain:**  Solana (Rust, Anchor, Solana Web3.js)
-**Tools:** Docker, Git, Linux (Arch), Postman, VS Code  
-
----
-
-## 🧩 Featured Projects
+## Featured Projects
 | Project | Description | Tech |
-|----------|--------------|------|
-| [ChatNest](https://github.com/yourusername/chatnest) | Real-time chat backend with NestJS, Socket.IO, MongoDB | NestJS, WebSocket, JWT |
-| [DeFiVault](https://github.com/yourusername/defivault) | Smart contract + Node backend for DeFi app | Solidity, Hardhat, Web3.js |
-| [VideoRTC](https://github.com/yourusername/videortc) | Video call app using WebRTC + Nest backend | WebRTC, Socket.IO, React |
+|---|---|---|
+| [Crypto Exchange](https://github.com/dinetap-backend/cex-centralized-exchange) | Wallets, market orders and trade history | TypeScript, React, Express, Prisma, MongoDB |
+| [DeFi Staking](https://github.com/dinetap-backend/defi-staking-mtk) | Token staking smart contract | Solidity |
+| [MultiSig Wallet](https://github.com/dinetap-backend/MutliSignatureWallet) | Multi-signature wallet contract | Solidity |
+| [Video Streaming](https://github.com/dinetap-backend/custom-video-streaming-platform) | Custom video streaming platform | TypeScript |
 
----
+## Currently Learning
+Solana programs (Anchor) · NestJS microservices
 
-## 🧠 Currently Learning
-- NestJS Microservices  
-- Solana & Ethereum smart contract dev  
-- Blockchain backend integration  
-
----
-
-## 📫 Connect with Me
-[LinkedIn](https://linkedin.com/in/your-link) • [Twitter/X](https://x.com/shahnawaz_io)
+## Connect
+[LinkedIn](https://www.linkedin.com/in/md-shahnawaz-24850332a)
